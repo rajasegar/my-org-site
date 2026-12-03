@@ -6,8 +6,7 @@ GIMP stands for GNU Image Manipulation Program
 
 ** Tutorials
  - [[./abstract-bg-using-solid-noise-tutorial.org][Abstract Background using Solid Noise]]
- - TBA
- - TBA
+ - [[./gradient-flare-animation-script.org][Automating Gradient Flare Animations in GIMP 3 Using Script-Fu]]
 
 ** Articles
  - TBA

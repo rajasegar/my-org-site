@@ -3,17 +3,14 @@
 
 * Digital Life of Rajasegar
 
-This website is my digital footprint on the Internet. I am Rajasegar
-Hello and welcome to my blog! I'm Rajasegar, a developer with a passion for sharing knowledge and experiences with like-minded individuals.
+This website is my digital footprint on the Internet. I am Rajasegar.
+Hello and welcome to my blog! I'm a developer with a passion for sharing knowledge and experiences with like-minded individuals.
 When I'm not working, you can find me exploring new ideas, learning from others, and reflecting on life's journey.
 
 This space is where I share my thoughts, ideas, and stories on GIMP, Emacs and GMIC and so on.
 I'm excited to connect with you, learn from your perspectives, and grow together. Thanks for stopping by!
 
-
-
-
-* Links
+* My Daily Drivers
 
 - [[https://gimp.org][GIMP]]
 - [[https://www.gnu.org/software/emacs/][Emacs]]

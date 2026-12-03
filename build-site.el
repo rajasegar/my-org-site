@@ -58,7 +58,7 @@
              )
        (list "org-site:images"
              :base-directory "./content/images"
-             :base-extension "png\\|jpg\\|svg"
+             :base-extension "png\\|jpg\\|svg\\|gif"
              :publishing-directory "./public/images"
              :publishing-function 'org-publish-attachment
              :recursive t   

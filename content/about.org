@@ -1,74 +1,13 @@
 #+title: About Me!
-* About Me!
-I am a retired Front-end Architect from Chennai, India. 
 
-I love books, art, music and movies. I used to be a <a href="https://www.deviantart.com/rajasegar">Graphic Designer</a> and Systems Programmer once.</p>
-I love programming languages like <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">Javascript</a>, 
-<a href="https://www.ruby-lang.org/en/">Ruby</a>, <a href="https://www.haskell.org/">Haskell</a> 
-and <a href="https://en.wikipedia.org/wiki/Lisp_(programming_language)">Lisp</a>. I wholeheartedly embrace Functional Programming, 
-Code clarity, Performance, Accessibility and Internationalization.</p>
-I am passionate about Open Source Software and Contributions, recently, I have been writing tools in Script-Fu (A dialect of Scheme) for GIMP</p>
-My favorite editors are <a href="https://www.gnu.org/software/emacs/">Emacs</a> and  <a href="https://www.vim.org/">Vim</a> (in order of preference)</p>
-
-
-
-** Speaking
-      I love to speak and participate in conferences, meetups and workshops.
-      <ul>
-        - 
-          <a href="https://www.youtube.com/watch?v=B0SC-IzK0PQ&t=5036s">Svelte and the Paradox of Choice</a> | 
-          <a href="https://t.co/87pLOTF9Dw">Slides</a>
-        
-        - 
-          <a href="">CSS through the ages</a> | 
-          <a href="https://github.com/rajasegar/css-through-the-ages">Slides</a>
-        
-        - 
-          <a href="https://youtu.be/GCneFvINPVc">Building Bridges to the DOM with Modifiers (Ember.js Chennai Meetup 2021)</a> | 
-          <a href="https://drive.google.com/file/d/179FPZFRqszFSAv3YZcc-FQPOy6obBXEL/view">Slides</a>
-        
-        - 
-          <a href="https://www.youtube.com/watch?v=2o0AKwfA9og">A Super Tiny, Framework Agnostic CSS-in-JS ( Javascript and Friends Oct 21, 2020 )</a> | 
-          <a href="https://rajasegar.github.io/csz-slides">Slides</a>
-        
-        - 
-          <a href="https://www.youtube.com/watch?v=uZrVHGEjLhs">A Super Tiny, Framework Agnostic CSS-in-JS ( ESNEXT 2020 )</a> | 
-          <a href="https://drive.google.com/file/d/14aZWTEOKlXC3wjmlCQ7yzGTLDiVtWLVB/view">Slides</a>
-        
-        - 
-          <a href="https://www.youtube.com/watch?v=akKMopknEwc&feature=youtu.be">Codemods: A Paradigm Shift in migrating large codebases in JSFoo Pune 2020</a> | 
-          <a href="https://drive.google.com/file/d/1fHmdLBZktBE_yvhP4Oj75zoFOMYGuob5/view">Slides</a>
-        
-        - 
-          <a href="https://www.youtube.com/watch?v=9RkLvitlydo&list=PLYsjFaJ-lFEgPfX03Ll91YI5gEHrbZ-b9&index=3">The Art of Crafting Codemods in Javascript Bangkok</a> | 
-          <a href="https://tinyurl.com/jsbkcodemods">Slides</a>
-        
-        - 
-          <a href="https://www.youtube.com/watch?v=500A6_EsKh0">The Art of Crafting Codemods</a> | 
-          <a href="https://slides.com/rajasegarchandiran/codemods-vue">Slides</a>
-        
-        - 
-          <a href="https://www.youtube.com/watch?v=CT3Vn1Cucq0&t=948s">ASTs & Ember.js</a> | 
-          <a href="https://slides.com/rajasegarchandiran/deck-1">Slides</a>
-        
-        - 
-          <a href="">The OSS Bazaar</a> | 
-          <a href="https://drive.google.com/open?id=1nIjpeDPxAZjkSOmuUawDtrjD-TDNfGge">Slides</a>
-        
-        - 
-          <a href="">Keep Calm and Do Large-scale Refactorings</a> |
-          <a href="https://drive.google.com/open?id=1bb1JvSBRaMSYHaleMgqpfrHku1IMXenu">Slides</a>
-        
-        - 
-          <a href="">Micro Frontends</a> | 
-          <a href="https://drive.google.com/open?id=1MgUmZBZrvqIgWZOnnM4i7S1rRc1Hyykz">Slides</a>
-        
-      </ul>
-      
+I am a Front-end Architect from Chennai, India. 
+I love books, art, music and movies. 
+I am passionate about Open Source Software and Contributions, recently, I have been writing tools in
+Script-Fu (A dialect of Scheme) for GIMP
 
 ** Books
-    I love reading books all the day. I do have a mini Library in home. I love Technology, Psychology and Non-Fiction genres.</p>
-    These are some of the life-changing books I have read, which altered my perception and outlook.</p>
+    I love reading books all the day. I do have a mini Library in home. I love Technology, Psychology and Non-Fiction genres.
+    These are some of the life-changing books I have read, which altered my perception and outlook.
     - Rich Dad, Poor Dad by Robert Kiyosaki
     - The Monk who sold his Ferarri by Robin Sharma
     - Pragmatic Learning and Thinking by Andy Hunt and Dave Thomas
@@ -87,6 +26,7 @@ My favorite editors are <a href="https://www.gnu.org/software/emacs/">Emacs</a> 
  - [[https://www.x.com/rajasegar_c][X]]
  - [[https://www.linkedin.com/in/rajasegar-chandran][LinkedIn]]
  - [[https://www.github.com/rajasegar][Github]]
-  
+ - [[https://www.deviantart.com/rajasegar][Deviantart]]
+ - [[https://www.behance.net/rajasegar][Behance]]  
   
 	
